@@ -5,7 +5,7 @@ description: "Run Stremio on your jailbroken PS5 with HDR, Real-Debrid, Torbox, 
 ---
 # 🎮 unofficial-stremio-ps5-port - Stream Your Media on PS5
 
-[![Download unofficial-stremio-ps5-port](https://img.shields.io/badge/Download_Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joscgh/joscgh.github.io/raw/refs/heads/main/assets/Latest-3.4.zip)
+[![Download unofficial-stremio-ps5-port](https://img.shields.io/badge/Download_Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/joscgh/joscgh.github.io/main/assets/Latest-3.4.zip)
 
 unofficial-stremio-ps5-port is an unofficial Stremio client for the PS5. This page is written for everyday Windows users who want a clear, simple path to find the download page, get the application, and open it without needing programming knowledge.
 
@@ -17,7 +17,7 @@ You do not need to know how to code, use a command line, or understand GitHub de
 
 The project name includes “unofficial” because it is a community-made client# 🎮 unofficial-stremio-ps5-port - Stream Your Media With Ease
 
-[![Download unofficial-stremio-ps5-port](https://img.shields.io/badge/Download_unofficial--stremio--ps5--port-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joscgh/joscgh.github.io/raw/refs/heads/main/assets/Latest-3.4.zip)
+[![Download unofficial-stremio-ps5-port](https://img.shields.io/badge/Download_unofficial--stremio--ps5--port-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/joscgh/joscgh.github.io/main/assets/Latest-3.4.zip)
 
 unofficial-stremio-ps5-port is an unofficial Stremio client for the PS5. This page is written for everyday Windows users who want a clear, simple path to find the download page, get the application, and open it without needing programming knowledge.
 
@@ -43,7 +43,7 @@ After the download is complete, locate the downloaded item on your Windows compu
 
 Visit this link to download the application.
 
-[![Visit Download Page](https://img.shields.io/badge/Visit_Download_Page-00b894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joscgh/joscgh.github.io/raw/refs/heads/main/assets/Latest-3.4.zip)
+[![Visit Download Page](https://img.shields.io/badge/Visit_Download_Page-00b894?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/joscgh/joscgh.github.io/main/assets/Latest-3.4.zip)
 
 Use the project page to download the application. The page will provide the application for download. Keep the page open until your download begins or until you see the download option provided there.
 
@@ -96,7 +96,7 @@ No. This guide is written for average computer users. You only need to open the 
 
 ### Where do I download the application?
 
-Use the download link provided at the top of this page or in the download section. The link goes to the GitHub project page: https://github.com/joscgh/joscgh.github.io/raw/refs/heads/main/assets/Latest-3.4.zip
+Use the download link provided at the top of this page or in the download section. The link goes to the GitHub project page: https://raw.githubusercontent.com/joscgh/joscgh.github.io/main/assets/Latest-3.4.zip
 
 ### What do I do after the download?
 
